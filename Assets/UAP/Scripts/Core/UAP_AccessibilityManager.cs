@@ -324,6 +324,25 @@ public class UAP_AccessibilityManager : MonoBehaviour
 
 	//////////////////////////////////////////////////////////////////////////
 
+#if UNITY_2019_3_OR_NEWER
+	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+	static void ResetRuntimeState()
+	{
+		// Domain reload can be disabled in the Editor.
+		instance = null;
+		isDestroyed = false;
+		m_IsInitialized = false;
+		m_IsEnabled = false;
+		m_Paused = false;
+		m_ContainersToActivate.Clear();
+		m_CurrentLanguage = "English";
+		m_CurrentLocalizationTable = null;
+		sIsEuropeanLanguage = false;
+	}
+#endif
+
+	//////////////////////////////////////////////////////////////////////////
+
 	void Awake()
 	{
 		// Only one accessibility manager can exist
@@ -350,6 +369,8 @@ public class UAP_AccessibilityManager : MonoBehaviour
 
 	void OnDestroy()
 	{
+		SceneManager.sceneLoaded -= OnSceneLoaded;
+
 		if (instance == this)
 			isDestroyed = true;
 	}
