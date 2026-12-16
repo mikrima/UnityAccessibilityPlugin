@@ -18,7 +18,7 @@ Tested in Unity 5.6 to Unity 2020.1.
 # Installation
 1. Download or clone this repo.
 2. Copy the UAP folder into your project's asset folder.
-3. Follow the Quick Start Guide either using the included PDF or the online guide <a href="http://www.metalpopgames.com/assetstore/accessibility/doc/QuickStart.html">here</a>.
+3. Follow the [bundled Quick Start Guide (PDF)](Assets/UAP/UAP_QuickStartGuide.pdf) or the [online Quick Start Guide](http://www.metalpopgames.com/assetstore/accessibility/doc/QuickStart.html).
 4. Watch the basic tutorial video on <a href="https://www.youtube.com/watch?v=SJuQWf7p9T4&ab_channel=MetalPopGames">Youtube</a>.
 
 # Basic Functionality
@@ -36,7 +36,11 @@ The plugin will try to detect a screen reader running in the background and enab
 it will sit dormant and not interfere with the app (making it usable for non-blind users).
 
 # Documentation
-The documentation, how-to guides and further examples can be found <a href="http://www.metalpopgames.com/assetstore/accessibility/doc/index.html">here</a>.<br>
+
+- [Bundled Quick Start Guide (PDF)](Assets/UAP/UAP_QuickStartGuide.pdf)
+- [Online documentation](http://www.metalpopgames.com/assetstore/accessibility/doc/index.html), [how-to guides](http://www.metalpopgames.com/assetstore/accessibility/doc/HowToGuides.html), and [API class index](http://www.metalpopgames.com/assetstore/accessibility/doc/classes.html)
+- [Example Unity scenes](Assets/UAP/Examples)
+
 There's also a tutorial video demonstrating the basic setup: <a href="https://www.youtube.com/watch?v=SJuQWf7p9T4">Basic Tutorial Video</a>.<br>
 Here's a forum thread for discussion and support on the Unity forums: <a href="https://forum.unity.com/threads/released-ui-accessibility-plugin-uap-v1-0.469298/?_ga=2.92342237.1961910733.1618848783-1844297938.1510951995">UI Accessibility Plugin</a>
 
